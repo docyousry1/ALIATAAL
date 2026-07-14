@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATTAL | تيشيرتات رياضية بريميوم</title>
+    <meta name="description" content="ATTAL - تيشيرتات رياضية بريميوم للجيم والتمرين. خامة عالية الجودة، تصميم عصري، وراحة لا مثيل لها. اطلب الآن!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="images/logo.jpg" alt="ATTAL Logo" class="logo-img">
+            </a>
+            <div class="nav-links">
+                <a href="#products" class="nav-link">المنتجات</a>
+                <a href="#features" class="nav-link">المميزات</a>
+                <a href="#order" class="nav-link nav-link-cta">اطلب الآن</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="فتح القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#products" class="mobile-link">المنتجات</a>
+            <a href="#features" class="mobile-link">المميزات</a>
+            <a href="#order" class="mobile-link mobile-link-cta">اطلب الآن</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>New Collection 2026</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">صُنعت</span>
+                    <span class="title-line title-accent">للأبطال</span>
+                </h1>
+                <p class="hero-subtitle">تيشيرتات رياضية بريميوم بخامات عالية الجودة، مصممة لتمنحك الراحة والأداء الأقصى في كل تمرين.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn btn-primary btn-glow">
+                        <span>تسوّق الآن</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#features" class="btn btn-ghost">
+                        <span>اكتشف المزيد</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="500">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">عميل سعيد</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="100">0</span><span class="stat-plus">%</span>
+                        <span class="stat-label">جودة مضمونة</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-label">ألوان مميزة</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <div class="hero-image-ring"></div>
+                    <div class="hero-image-ring ring-2"></div>
+                    <img src="images/tshirt-black.jpg" alt="ATTAL T-shirt" class="hero-main-image" id="heroImage">
+                    <div class="hero-image-glow"></div>
+                </div>
+                <div class="hero-floating-cards">
+                    <div class="floating-card card-1">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        <span>Premium Quality</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        <span>Comfort Fit</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>اسكرول لتحت</span>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">OUR COLLECTION</span>
+                <h2 class="section-title">اختار تيشيرتك</h2>
+                <p class="section-desc">ثلاث ألوان مميزة، كل واحد ليه شخصيته. اختار اللي يعبر عنك.</p>
+            </div>
+
+            <!-- Creative Product Showcase - Carousel -->
+            <div class="product-showcase">
+                <div class="showcase-track" id="showcaseTrack">
+                    <div class="showcase-card" data-color="olive" data-index="0">
+                        <div class="card-inner">
+                            <div class="card-image-wrap">
+                                <img src="images/tshirt-olive.jpg" alt="ATTAL T-shirt - Olive" class="card-image">
+                                <div class="card-overlay">
+                                    <span class="card-tag">BESTSELLER</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-name">Army Olive</h3>
+                                <p class="card-desc">اللون الزيتي العسكري - قوة وأناقة</p>
+                                <div class="card-color-dot" style="background: #556B2F;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-card" data-color="black" data-index="1">
+                        <div class="card-inner">
+                            <div class="card-image-wrap">
+                                <img src="images/tshirt-black.jpg" alt="ATTAL T-shirt - Black" class="card-image">
+                                <div class="card-overlay">
+                                    <span class="card-tag">CLASSIC</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-name">Shadow Black</h3>
+                                <p class="card-desc">الأسود الكلاسيكي - أناقة بلا حدود</p>
+                                <div class="card-color-dot" style="background: #1a1a1a;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-card" data-color="maroon" data-index="2">
+                        <div class="card-inner">
+                            <div class="card-image-wrap">
+                                <img src="images/tshirt-maroon.jpg" alt="ATTAL T-shirt - Maroon" class="card-image">
+                                <div class="card-overlay">
+                                    <span class="card-tag">NEW</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-name">Royal Maroon</h3>
+                                <p class="card-desc">الماروني الملكي - فخامة وتميز</p>
+                                <div class="card-color-dot" style="background: #5B2333;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="showcase-nav">
+                    <button class="showcase-btn prev-btn" id="prevBtn" aria-label="السابق">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    </button>
+                    <div class="showcase-dots" id="showcaseDots">
+                        <button class="dot active" data-index="0" aria-label="المنتج 1"></button>
+                        <button class="dot" data-index="1" aria-label="المنتج 2"></button>
+                        <button class="dot" data-index="2" aria-label="المنتج 3"></button>
+                    </div>
+                    <button class="showcase-btn next-btn" id="nextBtn" aria-label="التالي">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product Grid - All Colors -->
+            <div class="product-grid">
+                <div class="grid-header">
+                    <h3 class="grid-title">كل الألوان</h3>
+                    <div class="grid-line"></div>
+                </div>
+                <div class="grid-cards">
+                    <div class="grid-card" data-product="olive">
+                        <div class="grid-card-image">
+                            <img src="images/tshirt-olive.jpg" alt="Olive T-shirt">
+                            <div class="grid-card-actions">
+                                <button class="quick-order-btn" data-color="Army Olive" data-color-code="olive">اطلب الآن</button>
+                            </div>
+                        </div>
+                        <div class="grid-card-info">
+                            <span class="grid-card-color">Army Olive</span>
+                            <span class="grid-card-name">ATTAL Sport Tee</span>
+                        </div>
+                    </div>
+                    <div class="grid-card" data-product="black">
+                        <div class="grid-card-image">
+                            <img src="images/tshirt-black.jpg" alt="Black T-shirt">
+                            <div class="grid-card-actions">
+                                <button class="quick-order-btn" data-color="Shadow Black" data-color-code="black">اطلب الآن</button>
+                            </div>
+                        </div>
+                        <div class="grid-card-info">
+                            <span class="grid-card-color">Shadow Black</span>
+                            <span class="grid-card-name">ATTAL Sport Tee</span>
+                        </div>
+                    </div>
+                    <div class="grid-card" data-product="maroon">
+                        <div class="grid-card-image">
+                            <img src="images/tshirt-maroon.jpg" alt="Maroon T-shirt">
+                            <div class="grid-card-actions">
+                                <button class="quick-order-btn" data-color="Royal Maroon" data-color-code="maroon">اطلب الآن</button>
+                            </div>
+                        </div>
+                        <div class="grid-card-info">
+                            <span class="grid-card-color">Royal Maroon</span>
+                            <span class="grid-card-name">ATTAL Sport Tee</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">WHY ATTAL</span>
+                <h2 class="section-title">ليه تختار ATTAL؟</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>خامة بريميوم</h3>
+                    <p>قماش عالي الجودة يتحمل أقسى التمارين ويحافظ على شكله بعد الغسيل</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                    </div>
+                    <h3>راحة مطلقة</h3>
+                    <p>تصميم يلائم الجسم ويمنحك حرية الحركة الكاملة أثناء التمرين</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>تصميم عصري</h3>
+                    <p>ستايل مودرن يناسب الجيم والخروج. هتبان مختلف في كل مكان</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5a2 2 0 0 1-2 2h-1M6 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM19 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>
+                    </div>
+                    <h3>شحن سريع</h3>
+                    <p>توصيل لحد باب بيتك في أسرع وقت لكل محافظات مصر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order-section" id="order">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">ORDER NOW</span>
+                <h2 class="section-title">اطلب تيشيرتك</h2>
+                <p class="section-desc">اختار اللون والمقاس واملأ بياناتك وهنتواصل معاك فوراً</p>
+            </div>
+
+            <div class="order-layout">
+                <!-- Product Selection -->
+                <div class="order-product-panel">
+                    <div class="order-product-preview">
+                        <img src="images/tshirt-black.jpg" alt="Selected product" id="orderPreviewImg" class="order-preview-img">
+                        <div class="order-preview-badge">
+                            <span id="orderPreviewColor">Shadow Black</span>
+                        </div>
+                    </div>
+
+                    <!-- Color Selection -->
+                    <div class="order-option">
+                        <label class="option-label">اختار اللون</label>
+                        <div class="color-selector" id="colorSelector">
+                            <button class="color-btn" data-color="olive" data-name="Army Olive" data-img="images/tshirt-olive.jpg" aria-label="Olive">
+                                <span class="color-swatch" style="background: #556B2F;"></span>
+                                <span class="color-name">Olive</span>
+                            </button>
+                            <button class="color-btn active" data-color="black" data-name="Shadow Black" data-img="images/tshirt-black.jpg" aria-label="Black">
+                                <span class="color-swatch" style="background: #1a1a1a;"></span>
+                                <span class="color-name">Black</span>
+                            </button>
+                            <button class="color-btn" data-color="maroon" data-name="Royal Maroon" data-img="images/tshirt-maroon.jpg" aria-label="Maroon">
+                                <span class="color-swatch" style="background: #5B2333;"></span>
+                                <span class="color-name">Maroon</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Size Selection -->
+                    <div class="order-option">
+                        <label class="option-label">اختار المقاس</label>
+                        <div class="size-selector" id="sizeSelector">
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                        </div>
+                    </div>
+
+                    <!-- Quantity -->
+                    <div class="order-option">
+                        <label class="option-label">الكمية</label>
+                        <div class="quantity-selector">
+                            <button class="qty-btn" id="qtyMinus" aria-label="تقليل">−</button>
+                            <span class="qty-value" id="qtyValue">1</span>
+                            <button class="qty-btn" id="qtyPlus" aria-label="زيادة">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Form -->
+                <div class="order-form-panel">
+                    <form class="order-form" id="orderForm">
+                        <h3 class="form-title">بيانات الشحن</h3>
+                        
+                        <div class="form-group">
+                            <label for="customerName">الاسم بالكامل</label>
+                            <div class="input-wrap">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                                <input type="text" id="customerName" name="name" placeholder="اكتب اسمك هنا" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customerPhone">رقم الموبايل</label>
+                            <div class="input-wrap">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                                <input type="tel" id="customerPhone" name="phone" placeholder="01xxxxxxxxx" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customerCity">المحافظة</label>
+                                <div class="input-wrap">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    <input type="text" id="customerCity" name="city" placeholder="المحافظة" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="customerArea">المنطقة</label>
+                                <div class="input-wrap">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                                    <input type="text" id="customerArea" name="area" placeholder="المنطقة / الحي" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customerAddress">العنوان بالتفصيل</label>
+                            <div class="input-wrap textarea-wrap">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <textarea id="customerAddress" name="address" placeholder="الشارع - رقم العمارة - الدور - الشقة" rows="3" required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customerNotes">ملاحظات (اختياري)</label>
+                            <div class="input-wrap textarea-wrap">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                                <textarea id="customerNotes" name="notes" placeholder="أي ملاحظات إضافية..." rows="2"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Payment Section -->
+                        <div class="payment-section">
+                            <h3 class="form-title">طريقة الدفع</h3>
+                            <div class="payment-methods">
+                                <label class="payment-method" id="paymentCOD">
+                                    <input type="radio" name="payment" value="cod" checked>
+                                    <div class="payment-card">
+                                        <div class="payment-icon">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20"/></svg>
+                                        </div>
+                                        <div class="payment-info">
+                                            <span class="payment-name">الدفع عند الاستلام</span>
+                                            <span class="payment-desc">ادفع لما الأوردر يوصلك</span>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="payment-method" id="paymentInstapay">
+                                    <input type="radio" name="payment" value="instapay">
+                                    <div class="payment-card">
+                                        <div class="payment-icon instapay-icon">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                        </div>
+                                        <div class="payment-info">
+                                            <span class="payment-name">انستا باي</span>
+                                            <span class="payment-desc">تحويل على انستا باي</span>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="payment-method" id="paymentWallet">
+                                    <input type="radio" name="payment" value="wallet">
+                                    <div class="payment-card">
+                                        <div class="payment-icon wallet-icon">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 10h20"/><circle cx="17" cy="14" r="1.5"/></svg>
+                                        </div>
+                                        <div class="payment-info">
+                                            <span class="payment-name">محفظة إلكترونية</span>
+                                            <span class="payment-desc">فودافون كاش / أورانج / اتصالات</span>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <!-- Payment Details (shown when instapay/wallet selected) -->
+                            <div class="payment-details" id="paymentDetails">
+                                <div class="payment-number-card">
+                                    <div class="payment-number-info">
+                                        <span class="payment-number-label">رقم التحويل</span>
+                                        <span class="payment-number-value" id="paymentNumber">01229976327</span>
+                                    </div>
+                                    <button type="button" class="copy-btn" id="copyPaymentBtn" aria-label="نسخ الرقم">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                        <span>نسخ</span>
+                                    </button>
+                                </div>
+                                <p class="payment-note">* ابعت صورة التحويل على الواتساب بعد الطلب</p>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submitOrderBtn">
+                            <span class="submit-text">تأكيد الطلب</span>
+                            <span class="submit-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                            </span>
+                            <span class="submit-loading" style="display:none;">
+                                <span class="spinner"></span>
+                                جاري الإرسال...
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-content">
+            <div class="modal-check">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3>تم إرسال طلبك بنجاح! 🎉</h3>
+            <p>هنتواصل معاك على الواتساب في أقرب وقت لتأكيد الطلب.</p>
+            <button class="modal-close-btn" id="closeModal">تمام</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="images/logo.jpg" alt="ATTAL Logo" class="footer-logo">
+                    <p class="footer-tagline">صُنعت للأبطال</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#products">المنتجات</a>
+                    <a href="#features">المميزات</a>
+                    <a href="#order">اطلب الآن</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://wa.me/201229976327" target="_blank" class="social-link whatsapp" aria-label="WhatsApp">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ATTAL. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/201229976327" target="_blank" class="whatsapp-fab" id="whatsappFab" aria-label="تواصل معانا على واتساب">
+        <div class="fab-pulse"></div>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="fab-tooltip">تواصل معانا</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
